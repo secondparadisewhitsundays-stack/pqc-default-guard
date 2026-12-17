@@ -1,0 +1,16 @@
+{
+  "n_handshakes": 39,
+  "n_variants": 13,
+  "static_handshake_agree": 39,
+  "agreement_rate": 1.0,
+  "default_negotiated": [
+    "X25519MLKEM768",
+    "X25519MLKEM768",
+    "X25519MLKEM768"
+  ],
+  "classical_negotiated": [
+    "X25519",
+    "X25519",
+    "X25519"
+  ]
+}

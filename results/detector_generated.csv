@@ -1,0 +1,497 @@
+id,construction,expected,got,exact_match,snippet
+0,node/plain,pq_strong,pq_strong,True,"ecdhCurve: 'X25519MLKEM768',"
+1,node/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\necdhCurve: 'X25519MLKEM768',"
+2,node/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\necdhCurve: 'X25519MLKEM768',"
+3,node/plain,pq_strong,pq_strong,True,"ecdhCurve: 'X25519MLKEM768:X25519',"
+4,node/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\necdhCurve: 'X25519MLKEM768:X25519',"
+5,node/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\necdhCurve: 'X25519MLKEM768:X25519',"
+6,node/plain,pq_strong,pq_strong,True,"ecdhCurve: 'X25519:X25519MLKEM768',"
+7,node/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\necdhCurve: 'X25519:X25519MLKEM768',"
+8,node/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\necdhCurve: 'X25519:X25519MLKEM768',"
+9,node/plain,pq_strong,pq_strong,True,"ecdhCurve: 'X25519MLKEM768:X25519:prime256v1:secp384r1',"
+10,node/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\necdhCurve: 'X25519MLKEM768:X25519:prime256v1:secp384r1',"
+11,node/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\necdhCurve: 'X25519MLKEM768:X25519:prime256v1:secp384r1',"
+12,node/plain,pq_strong,pq_strong,True,"ecdhCurve: 'SecP256r1MLKEM768',"
+13,node/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\necdhCurve: 'SecP256r1MLKEM768',"
+14,node/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\necdhCurve: 'SecP256r1MLKEM768',"
+15,node/plain,pq_strong,pq_strong,True,"ecdhCurve: 'SecP256r1MLKEM768:X25519',"
+16,node/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\necdhCurve: 'SecP256r1MLKEM768:X25519',"
+17,node/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\necdhCurve: 'SecP256r1MLKEM768:X25519',"
+18,node/plain,pq_strong,pq_strong,True,"ecdhCurve: 'X25519:SecP256r1MLKEM768',"
+19,node/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\necdhCurve: 'X25519:SecP256r1MLKEM768',"
+20,node/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\necdhCurve: 'X25519:SecP256r1MLKEM768',"
+21,node/plain,pq_strong,pq_strong,True,"ecdhCurve: 'SecP256r1MLKEM768:X25519:prime256v1:secp384r1',"
+22,node/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\necdhCurve: 'SecP256r1MLKEM768:X25519:prime256v1:secp384r1',"
+23,node/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\necdhCurve: 'SecP256r1MLKEM768:X25519:prime256v1:secp384r1',"
+24,node/plain,pq_strong,pq_strong,True,"ecdhCurve: 'SecP384r1MLKEM1024',"
+25,node/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\necdhCurve: 'SecP384r1MLKEM1024',"
+26,node/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\necdhCurve: 'SecP384r1MLKEM1024',"
+27,node/plain,pq_strong,pq_strong,True,"ecdhCurve: 'SecP384r1MLKEM1024:X25519',"
+28,node/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\necdhCurve: 'SecP384r1MLKEM1024:X25519',"
+29,node/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\necdhCurve: 'SecP384r1MLKEM1024:X25519',"
+30,node/plain,pq_strong,pq_strong,True,"ecdhCurve: 'X25519:SecP384r1MLKEM1024',"
+31,node/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\necdhCurve: 'X25519:SecP384r1MLKEM1024',"
+32,node/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\necdhCurve: 'X25519:SecP384r1MLKEM1024',"
+33,node/plain,pq_strong,pq_strong,True,"ecdhCurve: 'SecP384r1MLKEM1024:X25519:prime256v1:secp384r1',"
+34,node/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\necdhCurve: 'SecP384r1MLKEM1024:X25519:prime256v1:secp384r1',"
+35,node/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\necdhCurve: 'SecP384r1MLKEM1024:X25519:prime256v1:secp384r1',"
+36,node/plain,pq_strong,pq_strong,True,"ecdhCurve: 'MLKEM768',"
+37,node/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\necdhCurve: 'MLKEM768',"
+38,node/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\necdhCurve: 'MLKEM768',"
+39,node/plain,pq_strong,pq_strong,True,"ecdhCurve: 'MLKEM768:X25519',"
+40,node/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\necdhCurve: 'MLKEM768:X25519',"
+41,node/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\necdhCurve: 'MLKEM768:X25519',"
+42,node/plain,pq_strong,pq_strong,True,"ecdhCurve: 'X25519:MLKEM768',"
+43,node/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\necdhCurve: 'X25519:MLKEM768',"
+44,node/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\necdhCurve: 'X25519:MLKEM768',"
+45,node/plain,pq_strong,pq_strong,True,"ecdhCurve: 'MLKEM768:X25519:prime256v1:secp384r1',"
+46,node/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\necdhCurve: 'MLKEM768:X25519:prime256v1:secp384r1',"
+47,node/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\necdhCurve: 'MLKEM768:X25519:prime256v1:secp384r1',"
+48,node/plain,pq_strong,pq_strong,True,"ecdhCurve: 'MLKEM1024',"
+49,node/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\necdhCurve: 'MLKEM1024',"
+50,node/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\necdhCurve: 'MLKEM1024',"
+51,node/plain,pq_strong,pq_strong,True,"ecdhCurve: 'MLKEM1024:X25519',"
+52,node/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\necdhCurve: 'MLKEM1024:X25519',"
+53,node/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\necdhCurve: 'MLKEM1024:X25519',"
+54,node/plain,pq_strong,pq_strong,True,"ecdhCurve: 'X25519:MLKEM1024',"
+55,node/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\necdhCurve: 'X25519:MLKEM1024',"
+56,node/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\necdhCurve: 'X25519:MLKEM1024',"
+57,node/plain,pq_strong,pq_strong,True,"ecdhCurve: 'MLKEM1024:X25519:prime256v1:secp384r1',"
+58,node/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\necdhCurve: 'MLKEM1024:X25519:prime256v1:secp384r1',"
+59,node/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\necdhCurve: 'MLKEM1024:X25519:prime256v1:secp384r1',"
+60,node/plain,pq_weak,pq_weak,True,"ecdhCurve: 'MLKEM512',"
+61,node/comment-trap,pq_weak,pq_weak,True,"# previously X25519MLKEM768\necdhCurve: 'MLKEM512',"
+62,node/mldsa-decoy,pq_weak,pq_weak,True,"signature_algorithms = ML-DSA-65\necdhCurve: 'MLKEM512',"
+63,node/plain,pq_weak,pq_weak,True,"ecdhCurve: 'MLKEM512:X25519',"
+64,node/comment-trap,pq_weak,pq_weak,True,"# previously X25519MLKEM768\necdhCurve: 'MLKEM512:X25519',"
+65,node/mldsa-decoy,pq_weak,pq_weak,True,"signature_algorithms = ML-DSA-65\necdhCurve: 'MLKEM512:X25519',"
+66,node/plain,pq_strong,pq_strong,True,"ecdhCurve: 'MLKEM512:X25519MLKEM768',"
+67,node/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\necdhCurve: 'MLKEM512:X25519MLKEM768',"
+68,node/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\necdhCurve: 'MLKEM512:X25519MLKEM768',"
+69,node/plain,classical_only,classical_only,True,"ecdhCurve: 'X25519',"
+70,node/comment-trap,classical_only,classical_only,True,"# previously X25519MLKEM768\necdhCurve: 'X25519',"
+71,node/mldsa-decoy,classical_only,classical_only,True,"signature_algorithms = ML-DSA-65\necdhCurve: 'X25519',"
+72,node/plain,classical_only,classical_only,True,"ecdhCurve: 'X25519:prime256v1',"
+73,node/comment-trap,classical_only,classical_only,True,"# previously X25519MLKEM768\necdhCurve: 'X25519:prime256v1',"
+74,node/mldsa-decoy,classical_only,classical_only,True,"signature_algorithms = ML-DSA-65\necdhCurve: 'X25519:prime256v1',"
+75,node/plain,classical_only,classical_only,True,"ecdhCurve: 'X25519:prime256v1:secp384r1',"
+76,node/comment-trap,classical_only,classical_only,True,"# previously X25519MLKEM768\necdhCurve: 'X25519:prime256v1:secp384r1',"
+77,node/mldsa-decoy,classical_only,classical_only,True,"signature_algorithms = ML-DSA-65\necdhCurve: 'X25519:prime256v1:secp384r1',"
+78,node/plain,classical_only,classical_only,True,"ecdhCurve: 'prime256v1:secp384r1',"
+79,node/comment-trap,classical_only,classical_only,True,"# previously X25519MLKEM768\necdhCurve: 'prime256v1:secp384r1',"
+80,node/mldsa-decoy,classical_only,classical_only,True,"signature_algorithms = ML-DSA-65\necdhCurve: 'prime256v1:secp384r1',"
+81,nginx/plain,pq_strong,pq_strong,True,ssl_ecdh_curve X25519MLKEM768;
+82,nginx/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nssl_ecdh_curve X25519MLKEM768;
+83,nginx/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nssl_ecdh_curve X25519MLKEM768;
+84,nginx/plain,pq_strong,pq_strong,True,ssl_ecdh_curve X25519MLKEM768:X25519;
+85,nginx/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nssl_ecdh_curve X25519MLKEM768:X25519;
+86,nginx/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nssl_ecdh_curve X25519MLKEM768:X25519;
+87,nginx/plain,pq_strong,pq_strong,True,ssl_ecdh_curve X25519:X25519MLKEM768;
+88,nginx/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nssl_ecdh_curve X25519:X25519MLKEM768;
+89,nginx/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nssl_ecdh_curve X25519:X25519MLKEM768;
+90,nginx/plain,pq_strong,pq_strong,True,ssl_ecdh_curve X25519MLKEM768:X25519:prime256v1:secp384r1;
+91,nginx/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nssl_ecdh_curve X25519MLKEM768:X25519:prime256v1:secp384r1;
+92,nginx/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nssl_ecdh_curve X25519MLKEM768:X25519:prime256v1:secp384r1;
+93,nginx/plain,pq_strong,pq_strong,True,ssl_ecdh_curve SecP256r1MLKEM768;
+94,nginx/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nssl_ecdh_curve SecP256r1MLKEM768;
+95,nginx/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nssl_ecdh_curve SecP256r1MLKEM768;
+96,nginx/plain,pq_strong,pq_strong,True,ssl_ecdh_curve SecP256r1MLKEM768:X25519;
+97,nginx/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nssl_ecdh_curve SecP256r1MLKEM768:X25519;
+98,nginx/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nssl_ecdh_curve SecP256r1MLKEM768:X25519;
+99,nginx/plain,pq_strong,pq_strong,True,ssl_ecdh_curve X25519:SecP256r1MLKEM768;
+100,nginx/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nssl_ecdh_curve X25519:SecP256r1MLKEM768;
+101,nginx/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nssl_ecdh_curve X25519:SecP256r1MLKEM768;
+102,nginx/plain,pq_strong,pq_strong,True,ssl_ecdh_curve SecP256r1MLKEM768:X25519:prime256v1:secp384r1;
+103,nginx/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nssl_ecdh_curve SecP256r1MLKEM768:X25519:prime256v1:secp384r1;
+104,nginx/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nssl_ecdh_curve SecP256r1MLKEM768:X25519:prime256v1:secp384r1;
+105,nginx/plain,pq_strong,pq_strong,True,ssl_ecdh_curve SecP384r1MLKEM1024;
+106,nginx/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nssl_ecdh_curve SecP384r1MLKEM1024;
+107,nginx/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nssl_ecdh_curve SecP384r1MLKEM1024;
+108,nginx/plain,pq_strong,pq_strong,True,ssl_ecdh_curve SecP384r1MLKEM1024:X25519;
+109,nginx/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nssl_ecdh_curve SecP384r1MLKEM1024:X25519;
+110,nginx/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nssl_ecdh_curve SecP384r1MLKEM1024:X25519;
+111,nginx/plain,pq_strong,pq_strong,True,ssl_ecdh_curve X25519:SecP384r1MLKEM1024;
+112,nginx/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nssl_ecdh_curve X25519:SecP384r1MLKEM1024;
+113,nginx/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nssl_ecdh_curve X25519:SecP384r1MLKEM1024;
+114,nginx/plain,pq_strong,pq_strong,True,ssl_ecdh_curve SecP384r1MLKEM1024:X25519:prime256v1:secp384r1;
+115,nginx/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nssl_ecdh_curve SecP384r1MLKEM1024:X25519:prime256v1:secp384r1;
+116,nginx/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nssl_ecdh_curve SecP384r1MLKEM1024:X25519:prime256v1:secp384r1;
+117,nginx/plain,pq_strong,pq_strong,True,ssl_ecdh_curve MLKEM768;
+118,nginx/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nssl_ecdh_curve MLKEM768;
+119,nginx/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nssl_ecdh_curve MLKEM768;
+120,nginx/plain,pq_strong,pq_strong,True,ssl_ecdh_curve MLKEM768:X25519;
+121,nginx/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nssl_ecdh_curve MLKEM768:X25519;
+122,nginx/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nssl_ecdh_curve MLKEM768:X25519;
+123,nginx/plain,pq_strong,pq_strong,True,ssl_ecdh_curve X25519:MLKEM768;
+124,nginx/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nssl_ecdh_curve X25519:MLKEM768;
+125,nginx/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nssl_ecdh_curve X25519:MLKEM768;
+126,nginx/plain,pq_strong,pq_strong,True,ssl_ecdh_curve MLKEM768:X25519:prime256v1:secp384r1;
+127,nginx/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nssl_ecdh_curve MLKEM768:X25519:prime256v1:secp384r1;
+128,nginx/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nssl_ecdh_curve MLKEM768:X25519:prime256v1:secp384r1;
+129,nginx/plain,pq_strong,pq_strong,True,ssl_ecdh_curve MLKEM1024;
+130,nginx/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nssl_ecdh_curve MLKEM1024;
+131,nginx/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nssl_ecdh_curve MLKEM1024;
+132,nginx/plain,pq_strong,pq_strong,True,ssl_ecdh_curve MLKEM1024:X25519;
+133,nginx/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nssl_ecdh_curve MLKEM1024:X25519;
+134,nginx/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nssl_ecdh_curve MLKEM1024:X25519;
+135,nginx/plain,pq_strong,pq_strong,True,ssl_ecdh_curve X25519:MLKEM1024;
+136,nginx/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nssl_ecdh_curve X25519:MLKEM1024;
+137,nginx/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nssl_ecdh_curve X25519:MLKEM1024;
+138,nginx/plain,pq_strong,pq_strong,True,ssl_ecdh_curve MLKEM1024:X25519:prime256v1:secp384r1;
+139,nginx/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nssl_ecdh_curve MLKEM1024:X25519:prime256v1:secp384r1;
+140,nginx/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nssl_ecdh_curve MLKEM1024:X25519:prime256v1:secp384r1;
+141,nginx/plain,pq_weak,pq_weak,True,ssl_ecdh_curve MLKEM512;
+142,nginx/comment-trap,pq_weak,pq_weak,True,# previously X25519MLKEM768\nssl_ecdh_curve MLKEM512;
+143,nginx/mldsa-decoy,pq_weak,pq_weak,True,signature_algorithms = ML-DSA-65\nssl_ecdh_curve MLKEM512;
+144,nginx/plain,pq_weak,pq_weak,True,ssl_ecdh_curve MLKEM512:X25519;
+145,nginx/comment-trap,pq_weak,pq_weak,True,# previously X25519MLKEM768\nssl_ecdh_curve MLKEM512:X25519;
+146,nginx/mldsa-decoy,pq_weak,pq_weak,True,signature_algorithms = ML-DSA-65\nssl_ecdh_curve MLKEM512:X25519;
+147,nginx/plain,pq_strong,pq_strong,True,ssl_ecdh_curve MLKEM512:X25519MLKEM768;
+148,nginx/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nssl_ecdh_curve MLKEM512:X25519MLKEM768;
+149,nginx/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nssl_ecdh_curve MLKEM512:X25519MLKEM768;
+150,nginx/plain,classical_only,classical_only,True,ssl_ecdh_curve X25519;
+151,nginx/comment-trap,classical_only,classical_only,True,# previously X25519MLKEM768\nssl_ecdh_curve X25519;
+152,nginx/mldsa-decoy,classical_only,classical_only,True,signature_algorithms = ML-DSA-65\nssl_ecdh_curve X25519;
+153,nginx/plain,classical_only,classical_only,True,ssl_ecdh_curve X25519:prime256v1;
+154,nginx/comment-trap,classical_only,classical_only,True,# previously X25519MLKEM768\nssl_ecdh_curve X25519:prime256v1;
+155,nginx/mldsa-decoy,classical_only,classical_only,True,signature_algorithms = ML-DSA-65\nssl_ecdh_curve X25519:prime256v1;
+156,nginx/plain,classical_only,classical_only,True,ssl_ecdh_curve X25519:prime256v1:secp384r1;
+157,nginx/comment-trap,classical_only,classical_only,True,# previously X25519MLKEM768\nssl_ecdh_curve X25519:prime256v1:secp384r1;
+158,nginx/mldsa-decoy,classical_only,classical_only,True,signature_algorithms = ML-DSA-65\nssl_ecdh_curve X25519:prime256v1:secp384r1;
+159,nginx/plain,classical_only,classical_only,True,ssl_ecdh_curve prime256v1:secp384r1;
+160,nginx/comment-trap,classical_only,classical_only,True,# previously X25519MLKEM768\nssl_ecdh_curve prime256v1:secp384r1;
+161,nginx/mldsa-decoy,classical_only,classical_only,True,signature_algorithms = ML-DSA-65\nssl_ecdh_curve prime256v1:secp384r1;
+162,openssl/plain,pq_strong,pq_strong,True,Groups = X25519MLKEM768
+163,openssl/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nGroups = X25519MLKEM768
+164,openssl/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nGroups = X25519MLKEM768
+165,openssl/plain,pq_strong,pq_strong,True,Groups = X25519MLKEM768:X25519
+166,openssl/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nGroups = X25519MLKEM768:X25519
+167,openssl/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nGroups = X25519MLKEM768:X25519
+168,openssl/plain,pq_strong,pq_strong,True,Groups = X25519:X25519MLKEM768
+169,openssl/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nGroups = X25519:X25519MLKEM768
+170,openssl/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nGroups = X25519:X25519MLKEM768
+171,openssl/plain,pq_strong,pq_strong,True,Groups = X25519MLKEM768:X25519:prime256v1:secp384r1
+172,openssl/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nGroups = X25519MLKEM768:X25519:prime256v1:secp384r1
+173,openssl/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nGroups = X25519MLKEM768:X25519:prime256v1:secp384r1
+174,openssl/plain,pq_strong,pq_strong,True,Groups = SecP256r1MLKEM768
+175,openssl/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nGroups = SecP256r1MLKEM768
+176,openssl/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nGroups = SecP256r1MLKEM768
+177,openssl/plain,pq_strong,pq_strong,True,Groups = SecP256r1MLKEM768:X25519
+178,openssl/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nGroups = SecP256r1MLKEM768:X25519
+179,openssl/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nGroups = SecP256r1MLKEM768:X25519
+180,openssl/plain,pq_strong,pq_strong,True,Groups = X25519:SecP256r1MLKEM768
+181,openssl/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nGroups = X25519:SecP256r1MLKEM768
+182,openssl/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nGroups = X25519:SecP256r1MLKEM768
+183,openssl/plain,pq_strong,pq_strong,True,Groups = SecP256r1MLKEM768:X25519:prime256v1:secp384r1
+184,openssl/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nGroups = SecP256r1MLKEM768:X25519:prime256v1:secp384r1
+185,openssl/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nGroups = SecP256r1MLKEM768:X25519:prime256v1:secp384r1
+186,openssl/plain,pq_strong,pq_strong,True,Groups = SecP384r1MLKEM1024
+187,openssl/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nGroups = SecP384r1MLKEM1024
+188,openssl/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nGroups = SecP384r1MLKEM1024
+189,openssl/plain,pq_strong,pq_strong,True,Groups = SecP384r1MLKEM1024:X25519
+190,openssl/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nGroups = SecP384r1MLKEM1024:X25519
+191,openssl/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nGroups = SecP384r1MLKEM1024:X25519
+192,openssl/plain,pq_strong,pq_strong,True,Groups = X25519:SecP384r1MLKEM1024
+193,openssl/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nGroups = X25519:SecP384r1MLKEM1024
+194,openssl/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nGroups = X25519:SecP384r1MLKEM1024
+195,openssl/plain,pq_strong,pq_strong,True,Groups = SecP384r1MLKEM1024:X25519:prime256v1:secp384r1
+196,openssl/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nGroups = SecP384r1MLKEM1024:X25519:prime256v1:secp384r1
+197,openssl/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nGroups = SecP384r1MLKEM1024:X25519:prime256v1:secp384r1
+198,openssl/plain,pq_strong,pq_strong,True,Groups = MLKEM768
+199,openssl/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nGroups = MLKEM768
+200,openssl/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nGroups = MLKEM768
+201,openssl/plain,pq_strong,pq_strong,True,Groups = MLKEM768:X25519
+202,openssl/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nGroups = MLKEM768:X25519
+203,openssl/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nGroups = MLKEM768:X25519
+204,openssl/plain,pq_strong,pq_strong,True,Groups = X25519:MLKEM768
+205,openssl/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nGroups = X25519:MLKEM768
+206,openssl/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nGroups = X25519:MLKEM768
+207,openssl/plain,pq_strong,pq_strong,True,Groups = MLKEM768:X25519:prime256v1:secp384r1
+208,openssl/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nGroups = MLKEM768:X25519:prime256v1:secp384r1
+209,openssl/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nGroups = MLKEM768:X25519:prime256v1:secp384r1
+210,openssl/plain,pq_strong,pq_strong,True,Groups = MLKEM1024
+211,openssl/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nGroups = MLKEM1024
+212,openssl/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nGroups = MLKEM1024
+213,openssl/plain,pq_strong,pq_strong,True,Groups = MLKEM1024:X25519
+214,openssl/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nGroups = MLKEM1024:X25519
+215,openssl/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nGroups = MLKEM1024:X25519
+216,openssl/plain,pq_strong,pq_strong,True,Groups = X25519:MLKEM1024
+217,openssl/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nGroups = X25519:MLKEM1024
+218,openssl/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nGroups = X25519:MLKEM1024
+219,openssl/plain,pq_strong,pq_strong,True,Groups = MLKEM1024:X25519:prime256v1:secp384r1
+220,openssl/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nGroups = MLKEM1024:X25519:prime256v1:secp384r1
+221,openssl/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nGroups = MLKEM1024:X25519:prime256v1:secp384r1
+222,openssl/plain,pq_weak,pq_weak,True,Groups = MLKEM512
+223,openssl/comment-trap,pq_weak,pq_weak,True,# previously X25519MLKEM768\nGroups = MLKEM512
+224,openssl/mldsa-decoy,pq_weak,pq_weak,True,signature_algorithms = ML-DSA-65\nGroups = MLKEM512
+225,openssl/plain,pq_weak,pq_weak,True,Groups = MLKEM512:X25519
+226,openssl/comment-trap,pq_weak,pq_weak,True,# previously X25519MLKEM768\nGroups = MLKEM512:X25519
+227,openssl/mldsa-decoy,pq_weak,pq_weak,True,signature_algorithms = ML-DSA-65\nGroups = MLKEM512:X25519
+228,openssl/plain,pq_strong,pq_strong,True,Groups = MLKEM512:X25519MLKEM768
+229,openssl/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nGroups = MLKEM512:X25519MLKEM768
+230,openssl/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nGroups = MLKEM512:X25519MLKEM768
+231,openssl/plain,classical_only,classical_only,True,Groups = X25519
+232,openssl/comment-trap,classical_only,classical_only,True,# previously X25519MLKEM768\nGroups = X25519
+233,openssl/mldsa-decoy,classical_only,classical_only,True,signature_algorithms = ML-DSA-65\nGroups = X25519
+234,openssl/plain,classical_only,classical_only,True,Groups = X25519:prime256v1
+235,openssl/comment-trap,classical_only,classical_only,True,# previously X25519MLKEM768\nGroups = X25519:prime256v1
+236,openssl/mldsa-decoy,classical_only,classical_only,True,signature_algorithms = ML-DSA-65\nGroups = X25519:prime256v1
+237,openssl/plain,classical_only,classical_only,True,Groups = X25519:prime256v1:secp384r1
+238,openssl/comment-trap,classical_only,classical_only,True,# previously X25519MLKEM768\nGroups = X25519:prime256v1:secp384r1
+239,openssl/mldsa-decoy,classical_only,classical_only,True,signature_algorithms = ML-DSA-65\nGroups = X25519:prime256v1:secp384r1
+240,openssl/plain,classical_only,classical_only,True,Groups = prime256v1:secp384r1
+241,openssl/comment-trap,classical_only,classical_only,True,# previously X25519MLKEM768\nGroups = prime256v1:secp384r1
+242,openssl/mldsa-decoy,classical_only,classical_only,True,signature_algorithms = ML-DSA-65\nGroups = prime256v1:secp384r1
+243,python/plain,pq_strong,pq_strong,True,ctx.set_ecdh_curve('X25519MLKEM768')
+244,python/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nctx.set_ecdh_curve('X25519MLKEM768')
+245,python/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nctx.set_ecdh_curve('X25519MLKEM768')
+246,python/plain,pq_strong,pq_strong,True,ctx.set_ecdh_curve('X25519MLKEM768:X25519')
+247,python/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nctx.set_ecdh_curve('X25519MLKEM768:X25519')
+248,python/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nctx.set_ecdh_curve('X25519MLKEM768:X25519')
+249,python/plain,pq_strong,pq_strong,True,ctx.set_ecdh_curve('X25519:X25519MLKEM768')
+250,python/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nctx.set_ecdh_curve('X25519:X25519MLKEM768')
+251,python/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nctx.set_ecdh_curve('X25519:X25519MLKEM768')
+252,python/plain,pq_strong,pq_strong,True,ctx.set_ecdh_curve('X25519MLKEM768:X25519:prime256v1:secp384r1')
+253,python/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nctx.set_ecdh_curve('X25519MLKEM768:X25519:prime256v1:secp384r1')
+254,python/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nctx.set_ecdh_curve('X25519MLKEM768:X25519:prime256v1:secp384r1')
+255,python/plain,pq_strong,pq_strong,True,ctx.set_ecdh_curve('SecP256r1MLKEM768')
+256,python/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nctx.set_ecdh_curve('SecP256r1MLKEM768')
+257,python/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nctx.set_ecdh_curve('SecP256r1MLKEM768')
+258,python/plain,pq_strong,pq_strong,True,ctx.set_ecdh_curve('SecP256r1MLKEM768:X25519')
+259,python/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nctx.set_ecdh_curve('SecP256r1MLKEM768:X25519')
+260,python/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nctx.set_ecdh_curve('SecP256r1MLKEM768:X25519')
+261,python/plain,pq_strong,pq_strong,True,ctx.set_ecdh_curve('X25519:SecP256r1MLKEM768')
+262,python/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nctx.set_ecdh_curve('X25519:SecP256r1MLKEM768')
+263,python/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nctx.set_ecdh_curve('X25519:SecP256r1MLKEM768')
+264,python/plain,pq_strong,pq_strong,True,ctx.set_ecdh_curve('SecP256r1MLKEM768:X25519:prime256v1:secp384r1')
+265,python/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nctx.set_ecdh_curve('SecP256r1MLKEM768:X25519:prime256v1:secp384r1')
+266,python/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nctx.set_ecdh_curve('SecP256r1MLKEM768:X25519:prime256v1:secp384r1')
+267,python/plain,pq_strong,pq_strong,True,ctx.set_ecdh_curve('SecP384r1MLKEM1024')
+268,python/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nctx.set_ecdh_curve('SecP384r1MLKEM1024')
+269,python/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nctx.set_ecdh_curve('SecP384r1MLKEM1024')
+270,python/plain,pq_strong,pq_strong,True,ctx.set_ecdh_curve('SecP384r1MLKEM1024:X25519')
+271,python/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nctx.set_ecdh_curve('SecP384r1MLKEM1024:X25519')
+272,python/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nctx.set_ecdh_curve('SecP384r1MLKEM1024:X25519')
+273,python/plain,pq_strong,pq_strong,True,ctx.set_ecdh_curve('X25519:SecP384r1MLKEM1024')
+274,python/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nctx.set_ecdh_curve('X25519:SecP384r1MLKEM1024')
+275,python/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nctx.set_ecdh_curve('X25519:SecP384r1MLKEM1024')
+276,python/plain,pq_strong,pq_strong,True,ctx.set_ecdh_curve('SecP384r1MLKEM1024:X25519:prime256v1:secp384r1')
+277,python/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nctx.set_ecdh_curve('SecP384r1MLKEM1024:X25519:prime256v1:secp384r1')
+278,python/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nctx.set_ecdh_curve('SecP384r1MLKEM1024:X25519:prime256v1:secp384r1')
+279,python/plain,pq_strong,pq_strong,True,ctx.set_ecdh_curve('MLKEM768')
+280,python/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nctx.set_ecdh_curve('MLKEM768')
+281,python/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nctx.set_ecdh_curve('MLKEM768')
+282,python/plain,pq_strong,pq_strong,True,ctx.set_ecdh_curve('MLKEM768:X25519')
+283,python/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nctx.set_ecdh_curve('MLKEM768:X25519')
+284,python/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nctx.set_ecdh_curve('MLKEM768:X25519')
+285,python/plain,pq_strong,pq_strong,True,ctx.set_ecdh_curve('X25519:MLKEM768')
+286,python/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nctx.set_ecdh_curve('X25519:MLKEM768')
+287,python/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nctx.set_ecdh_curve('X25519:MLKEM768')
+288,python/plain,pq_strong,pq_strong,True,ctx.set_ecdh_curve('MLKEM768:X25519:prime256v1:secp384r1')
+289,python/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nctx.set_ecdh_curve('MLKEM768:X25519:prime256v1:secp384r1')
+290,python/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nctx.set_ecdh_curve('MLKEM768:X25519:prime256v1:secp384r1')
+291,python/plain,pq_strong,pq_strong,True,ctx.set_ecdh_curve('MLKEM1024')
+292,python/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nctx.set_ecdh_curve('MLKEM1024')
+293,python/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nctx.set_ecdh_curve('MLKEM1024')
+294,python/plain,pq_strong,pq_strong,True,ctx.set_ecdh_curve('MLKEM1024:X25519')
+295,python/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nctx.set_ecdh_curve('MLKEM1024:X25519')
+296,python/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nctx.set_ecdh_curve('MLKEM1024:X25519')
+297,python/plain,pq_strong,pq_strong,True,ctx.set_ecdh_curve('X25519:MLKEM1024')
+298,python/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nctx.set_ecdh_curve('X25519:MLKEM1024')
+299,python/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nctx.set_ecdh_curve('X25519:MLKEM1024')
+300,python/plain,pq_strong,pq_strong,True,ctx.set_ecdh_curve('MLKEM1024:X25519:prime256v1:secp384r1')
+301,python/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nctx.set_ecdh_curve('MLKEM1024:X25519:prime256v1:secp384r1')
+302,python/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nctx.set_ecdh_curve('MLKEM1024:X25519:prime256v1:secp384r1')
+303,python/plain,pq_weak,pq_weak,True,ctx.set_ecdh_curve('MLKEM512')
+304,python/comment-trap,pq_weak,pq_weak,True,# previously X25519MLKEM768\nctx.set_ecdh_curve('MLKEM512')
+305,python/mldsa-decoy,pq_weak,pq_weak,True,signature_algorithms = ML-DSA-65\nctx.set_ecdh_curve('MLKEM512')
+306,python/plain,pq_weak,pq_weak,True,ctx.set_ecdh_curve('MLKEM512:X25519')
+307,python/comment-trap,pq_weak,pq_weak,True,# previously X25519MLKEM768\nctx.set_ecdh_curve('MLKEM512:X25519')
+308,python/mldsa-decoy,pq_weak,pq_weak,True,signature_algorithms = ML-DSA-65\nctx.set_ecdh_curve('MLKEM512:X25519')
+309,python/plain,pq_strong,pq_strong,True,ctx.set_ecdh_curve('MLKEM512:X25519MLKEM768')
+310,python/comment-trap,pq_strong,pq_strong,True,# previously X25519MLKEM768\nctx.set_ecdh_curve('MLKEM512:X25519MLKEM768')
+311,python/mldsa-decoy,pq_strong,pq_strong,True,signature_algorithms = ML-DSA-65\nctx.set_ecdh_curve('MLKEM512:X25519MLKEM768')
+312,python/plain,classical_only,classical_only,True,ctx.set_ecdh_curve('X25519')
+313,python/comment-trap,classical_only,classical_only,True,# previously X25519MLKEM768\nctx.set_ecdh_curve('X25519')
+314,python/mldsa-decoy,classical_only,classical_only,True,signature_algorithms = ML-DSA-65\nctx.set_ecdh_curve('X25519')
+315,python/plain,classical_only,classical_only,True,ctx.set_ecdh_curve('X25519:prime256v1')
+316,python/comment-trap,classical_only,classical_only,True,# previously X25519MLKEM768\nctx.set_ecdh_curve('X25519:prime256v1')
+317,python/mldsa-decoy,classical_only,classical_only,True,signature_algorithms = ML-DSA-65\nctx.set_ecdh_curve('X25519:prime256v1')
+318,python/plain,classical_only,classical_only,True,ctx.set_ecdh_curve('X25519:prime256v1:secp384r1')
+319,python/comment-trap,classical_only,classical_only,True,# previously X25519MLKEM768\nctx.set_ecdh_curve('X25519:prime256v1:secp384r1')
+320,python/mldsa-decoy,classical_only,classical_only,True,signature_algorithms = ML-DSA-65\nctx.set_ecdh_curve('X25519:prime256v1:secp384r1')
+321,python/plain,classical_only,classical_only,True,ctx.set_ecdh_curve('prime256v1:secp384r1')
+322,python/comment-trap,classical_only,classical_only,True,# previously X25519MLKEM768\nctx.set_ecdh_curve('prime256v1:secp384r1')
+323,python/mldsa-decoy,classical_only,classical_only,True,signature_algorithms = ML-DSA-65\nctx.set_ecdh_curve('prime256v1:secp384r1')
+324,go/plain,pq_strong,pq_strong,True,"CurvePreferences: []tls.CurveID{tls.X25519MLKEM768},"
+325,go/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\nCurvePreferences: []tls.CurveID{tls.X25519MLKEM768},"
+326,go/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\nCurvePreferences: []tls.CurveID{tls.X25519MLKEM768},"
+327,go/plain,pq_strong,pq_strong,True,"CurvePreferences: []tls.CurveID{tls.X25519MLKEM768, tls.X25519},"
+328,go/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\nCurvePreferences: []tls.CurveID{tls.X25519MLKEM768, tls.X25519},"
+329,go/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\nCurvePreferences: []tls.CurveID{tls.X25519MLKEM768, tls.X25519},"
+330,go/plain,pq_strong,pq_strong,True,"CurvePreferences: []tls.CurveID{tls.X25519, tls.X25519MLKEM768},"
+331,go/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\nCurvePreferences: []tls.CurveID{tls.X25519, tls.X25519MLKEM768},"
+332,go/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\nCurvePreferences: []tls.CurveID{tls.X25519, tls.X25519MLKEM768},"
+333,go/plain,pq_strong,pq_strong,True,"CurvePreferences: []tls.CurveID{tls.X25519MLKEM768, tls.X25519, tls.CurveP256, tls.CurveP384},"
+334,go/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\nCurvePreferences: []tls.CurveID{tls.X25519MLKEM768, tls.X25519, tls.CurveP256, tls.CurveP384},"
+335,go/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\nCurvePreferences: []tls.CurveID{tls.X25519MLKEM768, tls.X25519, tls.CurveP256, tls.CurveP384},"
+336,go/plain,pq_strong,pq_strong,True,"CurvePreferences: []tls.CurveID{tls.SecP256r1MLKEM768},"
+337,go/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\nCurvePreferences: []tls.CurveID{tls.SecP256r1MLKEM768},"
+338,go/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\nCurvePreferences: []tls.CurveID{tls.SecP256r1MLKEM768},"
+339,go/plain,pq_strong,pq_strong,True,"CurvePreferences: []tls.CurveID{tls.SecP256r1MLKEM768, tls.X25519},"
+340,go/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\nCurvePreferences: []tls.CurveID{tls.SecP256r1MLKEM768, tls.X25519},"
+341,go/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\nCurvePreferences: []tls.CurveID{tls.SecP256r1MLKEM768, tls.X25519},"
+342,go/plain,pq_strong,pq_strong,True,"CurvePreferences: []tls.CurveID{tls.X25519, tls.SecP256r1MLKEM768},"
+343,go/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\nCurvePreferences: []tls.CurveID{tls.X25519, tls.SecP256r1MLKEM768},"
+344,go/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\nCurvePreferences: []tls.CurveID{tls.X25519, tls.SecP256r1MLKEM768},"
+345,go/plain,pq_strong,pq_strong,True,"CurvePreferences: []tls.CurveID{tls.SecP256r1MLKEM768, tls.X25519, tls.CurveP256, tls.CurveP384},"
+346,go/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\nCurvePreferences: []tls.CurveID{tls.SecP256r1MLKEM768, tls.X25519, tls.CurveP256, tls.CurveP384},"
+347,go/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\nCurvePreferences: []tls.CurveID{tls.SecP256r1MLKEM768, tls.X25519, tls.CurveP256, tls.CurveP384},"
+348,go/plain,pq_strong,pq_strong,True,"CurvePreferences: []tls.CurveID{tls.SecP384r1MLKEM1024},"
+349,go/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\nCurvePreferences: []tls.CurveID{tls.SecP384r1MLKEM1024},"
+350,go/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\nCurvePreferences: []tls.CurveID{tls.SecP384r1MLKEM1024},"
+351,go/plain,pq_strong,pq_strong,True,"CurvePreferences: []tls.CurveID{tls.SecP384r1MLKEM1024, tls.X25519},"
+352,go/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\nCurvePreferences: []tls.CurveID{tls.SecP384r1MLKEM1024, tls.X25519},"
+353,go/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\nCurvePreferences: []tls.CurveID{tls.SecP384r1MLKEM1024, tls.X25519},"
+354,go/plain,pq_strong,pq_strong,True,"CurvePreferences: []tls.CurveID{tls.X25519, tls.SecP384r1MLKEM1024},"
+355,go/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\nCurvePreferences: []tls.CurveID{tls.X25519, tls.SecP384r1MLKEM1024},"
+356,go/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\nCurvePreferences: []tls.CurveID{tls.X25519, tls.SecP384r1MLKEM1024},"
+357,go/plain,pq_strong,pq_strong,True,"CurvePreferences: []tls.CurveID{tls.SecP384r1MLKEM1024, tls.X25519, tls.CurveP256, tls.CurveP384},"
+358,go/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\nCurvePreferences: []tls.CurveID{tls.SecP384r1MLKEM1024, tls.X25519, tls.CurveP256, tls.CurveP384},"
+359,go/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\nCurvePreferences: []tls.CurveID{tls.SecP384r1MLKEM1024, tls.X25519, tls.CurveP256, tls.CurveP384},"
+360,go/plain,pq_strong,pq_strong,True,"CurvePreferences: []tls.CurveID{tls.MLKEM768},"
+361,go/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\nCurvePreferences: []tls.CurveID{tls.MLKEM768},"
+362,go/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\nCurvePreferences: []tls.CurveID{tls.MLKEM768},"
+363,go/plain,pq_strong,pq_strong,True,"CurvePreferences: []tls.CurveID{tls.MLKEM768, tls.X25519},"
+364,go/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\nCurvePreferences: []tls.CurveID{tls.MLKEM768, tls.X25519},"
+365,go/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\nCurvePreferences: []tls.CurveID{tls.MLKEM768, tls.X25519},"
+366,go/plain,pq_strong,pq_strong,True,"CurvePreferences: []tls.CurveID{tls.X25519, tls.MLKEM768},"
+367,go/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\nCurvePreferences: []tls.CurveID{tls.X25519, tls.MLKEM768},"
+368,go/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\nCurvePreferences: []tls.CurveID{tls.X25519, tls.MLKEM768},"
+369,go/plain,pq_strong,pq_strong,True,"CurvePreferences: []tls.CurveID{tls.MLKEM768, tls.X25519, tls.CurveP256, tls.CurveP384},"
+370,go/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\nCurvePreferences: []tls.CurveID{tls.MLKEM768, tls.X25519, tls.CurveP256, tls.CurveP384},"
+371,go/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\nCurvePreferences: []tls.CurveID{tls.MLKEM768, tls.X25519, tls.CurveP256, tls.CurveP384},"
+372,go/plain,pq_strong,pq_strong,True,"CurvePreferences: []tls.CurveID{tls.MLKEM1024},"
+373,go/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\nCurvePreferences: []tls.CurveID{tls.MLKEM1024},"
+374,go/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\nCurvePreferences: []tls.CurveID{tls.MLKEM1024},"
+375,go/plain,pq_strong,pq_strong,True,"CurvePreferences: []tls.CurveID{tls.MLKEM1024, tls.X25519},"
+376,go/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\nCurvePreferences: []tls.CurveID{tls.MLKEM1024, tls.X25519},"
+377,go/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\nCurvePreferences: []tls.CurveID{tls.MLKEM1024, tls.X25519},"
+378,go/plain,pq_strong,pq_strong,True,"CurvePreferences: []tls.CurveID{tls.X25519, tls.MLKEM1024},"
+379,go/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\nCurvePreferences: []tls.CurveID{tls.X25519, tls.MLKEM1024},"
+380,go/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\nCurvePreferences: []tls.CurveID{tls.X25519, tls.MLKEM1024},"
+381,go/plain,pq_strong,pq_strong,True,"CurvePreferences: []tls.CurveID{tls.MLKEM1024, tls.X25519, tls.CurveP256, tls.CurveP384},"
+382,go/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\nCurvePreferences: []tls.CurveID{tls.MLKEM1024, tls.X25519, tls.CurveP256, tls.CurveP384},"
+383,go/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\nCurvePreferences: []tls.CurveID{tls.MLKEM1024, tls.X25519, tls.CurveP256, tls.CurveP384},"
+384,go/plain,pq_weak,pq_weak,True,"CurvePreferences: []tls.CurveID{tls.MLKEM512},"
+385,go/comment-trap,pq_weak,pq_weak,True,"# previously X25519MLKEM768\nCurvePreferences: []tls.CurveID{tls.MLKEM512},"
+386,go/mldsa-decoy,pq_weak,pq_weak,True,"signature_algorithms = ML-DSA-65\nCurvePreferences: []tls.CurveID{tls.MLKEM512},"
+387,go/plain,pq_weak,pq_weak,True,"CurvePreferences: []tls.CurveID{tls.MLKEM512, tls.X25519},"
+388,go/comment-trap,pq_weak,pq_weak,True,"# previously X25519MLKEM768\nCurvePreferences: []tls.CurveID{tls.MLKEM512, tls.X25519},"
+389,go/mldsa-decoy,pq_weak,pq_weak,True,"signature_algorithms = ML-DSA-65\nCurvePreferences: []tls.CurveID{tls.MLKEM512, tls.X25519},"
+390,go/plain,pq_strong,pq_strong,True,"CurvePreferences: []tls.CurveID{tls.MLKEM512, tls.X25519MLKEM768},"
+391,go/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\nCurvePreferences: []tls.CurveID{tls.MLKEM512, tls.X25519MLKEM768},"
+392,go/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\nCurvePreferences: []tls.CurveID{tls.MLKEM512, tls.X25519MLKEM768},"
+393,go/plain,classical_only,classical_only,True,"CurvePreferences: []tls.CurveID{tls.X25519},"
+394,go/comment-trap,classical_only,classical_only,True,"# previously X25519MLKEM768\nCurvePreferences: []tls.CurveID{tls.X25519},"
+395,go/mldsa-decoy,classical_only,classical_only,True,"signature_algorithms = ML-DSA-65\nCurvePreferences: []tls.CurveID{tls.X25519},"
+396,go/plain,classical_only,classical_only,True,"CurvePreferences: []tls.CurveID{tls.X25519, tls.CurveP256},"
+397,go/comment-trap,classical_only,classical_only,True,"# previously X25519MLKEM768\nCurvePreferences: []tls.CurveID{tls.X25519, tls.CurveP256},"
+398,go/mldsa-decoy,classical_only,classical_only,True,"signature_algorithms = ML-DSA-65\nCurvePreferences: []tls.CurveID{tls.X25519, tls.CurveP256},"
+399,go/plain,classical_only,classical_only,True,"CurvePreferences: []tls.CurveID{tls.X25519, tls.CurveP256, tls.CurveP384},"
+400,go/comment-trap,classical_only,classical_only,True,"# previously X25519MLKEM768\nCurvePreferences: []tls.CurveID{tls.X25519, tls.CurveP256, tls.CurveP384},"
+401,go/mldsa-decoy,classical_only,classical_only,True,"signature_algorithms = ML-DSA-65\nCurvePreferences: []tls.CurveID{tls.X25519, tls.CurveP256, tls.CurveP384},"
+402,go/plain,classical_only,classical_only,True,"CurvePreferences: []tls.CurveID{tls.CurveP256, tls.CurveP384},"
+403,go/comment-trap,classical_only,classical_only,True,"# previously X25519MLKEM768\nCurvePreferences: []tls.CurveID{tls.CurveP256, tls.CurveP384},"
+404,go/mldsa-decoy,classical_only,classical_only,True,"signature_algorithms = ML-DSA-65\nCurvePreferences: []tls.CurveID{tls.CurveP256, tls.CurveP384},"
+405,java/plain,pq_strong,pq_strong,True,"p.setNamedGroups(new String[]{""X25519MLKEM768""});"
+406,java/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\np.setNamedGroups(new String[]{""X25519MLKEM768""});"
+407,java/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\np.setNamedGroups(new String[]{""X25519MLKEM768""});"
+408,java/plain,pq_strong,pq_strong,True,"p.setNamedGroups(new String[]{""X25519MLKEM768"", ""X25519""});"
+409,java/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\np.setNamedGroups(new String[]{""X25519MLKEM768"", ""X25519""});"
+410,java/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\np.setNamedGroups(new String[]{""X25519MLKEM768"", ""X25519""});"
+411,java/plain,pq_strong,pq_strong,True,"p.setNamedGroups(new String[]{""X25519"", ""X25519MLKEM768""});"
+412,java/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\np.setNamedGroups(new String[]{""X25519"", ""X25519MLKEM768""});"
+413,java/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\np.setNamedGroups(new String[]{""X25519"", ""X25519MLKEM768""});"
+414,java/plain,pq_strong,pq_strong,True,"p.setNamedGroups(new String[]{""X25519MLKEM768"", ""X25519"", ""prime256v1"", ""secp384r1""});"
+415,java/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\np.setNamedGroups(new String[]{""X25519MLKEM768"", ""X25519"", ""prime256v1"", ""secp384r1""});"
+416,java/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\np.setNamedGroups(new String[]{""X25519MLKEM768"", ""X25519"", ""prime256v1"", ""secp384r1""});"
+417,java/plain,pq_strong,pq_strong,True,"p.setNamedGroups(new String[]{""SecP256r1MLKEM768""});"
+418,java/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\np.setNamedGroups(new String[]{""SecP256r1MLKEM768""});"
+419,java/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\np.setNamedGroups(new String[]{""SecP256r1MLKEM768""});"
+420,java/plain,pq_strong,pq_strong,True,"p.setNamedGroups(new String[]{""SecP256r1MLKEM768"", ""X25519""});"
+421,java/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\np.setNamedGroups(new String[]{""SecP256r1MLKEM768"", ""X25519""});"
+422,java/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\np.setNamedGroups(new String[]{""SecP256r1MLKEM768"", ""X25519""});"
+423,java/plain,pq_strong,pq_strong,True,"p.setNamedGroups(new String[]{""X25519"", ""SecP256r1MLKEM768""});"
+424,java/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\np.setNamedGroups(new String[]{""X25519"", ""SecP256r1MLKEM768""});"
+425,java/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\np.setNamedGroups(new String[]{""X25519"", ""SecP256r1MLKEM768""});"
+426,java/plain,pq_strong,pq_strong,True,"p.setNamedGroups(new String[]{""SecP256r1MLKEM768"", ""X25519"", ""prime256v1"", ""secp384r1""});"
+427,java/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\np.setNamedGroups(new String[]{""SecP256r1MLKEM768"", ""X25519"", ""prime256v1"", ""secp384r1""});"
+428,java/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\np.setNamedGroups(new String[]{""SecP256r1MLKEM768"", ""X25519"", ""prime256v1"", ""secp384r1""});"
+429,java/plain,pq_strong,pq_strong,True,"p.setNamedGroups(new String[]{""SecP384r1MLKEM1024""});"
+430,java/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\np.setNamedGroups(new String[]{""SecP384r1MLKEM1024""});"
+431,java/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\np.setNamedGroups(new String[]{""SecP384r1MLKEM1024""});"
+432,java/plain,pq_strong,pq_strong,True,"p.setNamedGroups(new String[]{""SecP384r1MLKEM1024"", ""X25519""});"
+433,java/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\np.setNamedGroups(new String[]{""SecP384r1MLKEM1024"", ""X25519""});"
+434,java/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\np.setNamedGroups(new String[]{""SecP384r1MLKEM1024"", ""X25519""});"
+435,java/plain,pq_strong,pq_strong,True,"p.setNamedGroups(new String[]{""X25519"", ""SecP384r1MLKEM1024""});"
+436,java/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\np.setNamedGroups(new String[]{""X25519"", ""SecP384r1MLKEM1024""});"
+437,java/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\np.setNamedGroups(new String[]{""X25519"", ""SecP384r1MLKEM1024""});"
+438,java/plain,pq_strong,pq_strong,True,"p.setNamedGroups(new String[]{""SecP384r1MLKEM1024"", ""X25519"", ""prime256v1"", ""secp384r1""});"
+439,java/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\np.setNamedGroups(new String[]{""SecP384r1MLKEM1024"", ""X25519"", ""prime256v1"", ""secp384r1""});"
+440,java/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\np.setNamedGroups(new String[]{""SecP384r1MLKEM1024"", ""X25519"", ""prime256v1"", ""secp384r1""});"
+441,java/plain,pq_strong,pq_strong,True,"p.setNamedGroups(new String[]{""MLKEM768""});"
+442,java/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\np.setNamedGroups(new String[]{""MLKEM768""});"
+443,java/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\np.setNamedGroups(new String[]{""MLKEM768""});"
+444,java/plain,pq_strong,pq_strong,True,"p.setNamedGroups(new String[]{""MLKEM768"", ""X25519""});"
+445,java/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\np.setNamedGroups(new String[]{""MLKEM768"", ""X25519""});"
+446,java/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\np.setNamedGroups(new String[]{""MLKEM768"", ""X25519""});"
+447,java/plain,pq_strong,pq_strong,True,"p.setNamedGroups(new String[]{""X25519"", ""MLKEM768""});"
+448,java/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\np.setNamedGroups(new String[]{""X25519"", ""MLKEM768""});"
+449,java/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\np.setNamedGroups(new String[]{""X25519"", ""MLKEM768""});"
+450,java/plain,pq_strong,pq_strong,True,"p.setNamedGroups(new String[]{""MLKEM768"", ""X25519"", ""prime256v1"", ""secp384r1""});"
+451,java/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\np.setNamedGroups(new String[]{""MLKEM768"", ""X25519"", ""prime256v1"", ""secp384r1""});"
+452,java/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\np.setNamedGroups(new String[]{""MLKEM768"", ""X25519"", ""prime256v1"", ""secp384r1""});"
+453,java/plain,pq_strong,pq_strong,True,"p.setNamedGroups(new String[]{""MLKEM1024""});"
+454,java/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\np.setNamedGroups(new String[]{""MLKEM1024""});"
+455,java/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\np.setNamedGroups(new String[]{""MLKEM1024""});"
+456,java/plain,pq_strong,pq_strong,True,"p.setNamedGroups(new String[]{""MLKEM1024"", ""X25519""});"
+457,java/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\np.setNamedGroups(new String[]{""MLKEM1024"", ""X25519""});"
+458,java/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\np.setNamedGroups(new String[]{""MLKEM1024"", ""X25519""});"
+459,java/plain,pq_strong,pq_strong,True,"p.setNamedGroups(new String[]{""X25519"", ""MLKEM1024""});"
+460,java/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\np.setNamedGroups(new String[]{""X25519"", ""MLKEM1024""});"
+461,java/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\np.setNamedGroups(new String[]{""X25519"", ""MLKEM1024""});"
+462,java/plain,pq_strong,pq_strong,True,"p.setNamedGroups(new String[]{""MLKEM1024"", ""X25519"", ""prime256v1"", ""secp384r1""});"
+463,java/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\np.setNamedGroups(new String[]{""MLKEM1024"", ""X25519"", ""prime256v1"", ""secp384r1""});"
+464,java/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\np.setNamedGroups(new String[]{""MLKEM1024"", ""X25519"", ""prime256v1"", ""secp384r1""});"
+465,java/plain,pq_weak,pq_weak,True,"p.setNamedGroups(new String[]{""MLKEM512""});"
+466,java/comment-trap,pq_weak,pq_weak,True,"# previously X25519MLKEM768\np.setNamedGroups(new String[]{""MLKEM512""});"
+467,java/mldsa-decoy,pq_weak,pq_weak,True,"signature_algorithms = ML-DSA-65\np.setNamedGroups(new String[]{""MLKEM512""});"
+468,java/plain,pq_weak,pq_weak,True,"p.setNamedGroups(new String[]{""MLKEM512"", ""X25519""});"
+469,java/comment-trap,pq_weak,pq_weak,True,"# previously X25519MLKEM768\np.setNamedGroups(new String[]{""MLKEM512"", ""X25519""});"
+470,java/mldsa-decoy,pq_weak,pq_weak,True,"signature_algorithms = ML-DSA-65\np.setNamedGroups(new String[]{""MLKEM512"", ""X25519""});"
+471,java/plain,pq_strong,pq_strong,True,"p.setNamedGroups(new String[]{""MLKEM512"", ""X25519MLKEM768""});"
+472,java/comment-trap,pq_strong,pq_strong,True,"# previously X25519MLKEM768\np.setNamedGroups(new String[]{""MLKEM512"", ""X25519MLKEM768""});"
+473,java/mldsa-decoy,pq_strong,pq_strong,True,"signature_algorithms = ML-DSA-65\np.setNamedGroups(new String[]{""MLKEM512"", ""X25519MLKEM768""});"
+474,java/plain,classical_only,classical_only,True,"p.setNamedGroups(new String[]{""X25519""});"
+475,java/comment-trap,classical_only,classical_only,True,"# previously X25519MLKEM768\np.setNamedGroups(new String[]{""X25519""});"
+476,java/mldsa-decoy,classical_only,classical_only,True,"signature_algorithms = ML-DSA-65\np.setNamedGroups(new String[]{""X25519""});"
+477,java/plain,classical_only,classical_only,True,"p.setNamedGroups(new String[]{""X25519"", ""prime256v1""});"
+478,java/comment-trap,classical_only,classical_only,True,"# previously X25519MLKEM768\np.setNamedGroups(new String[]{""X25519"", ""prime256v1""});"
+479,java/mldsa-decoy,classical_only,classical_only,True,"signature_algorithms = ML-DSA-65\np.setNamedGroups(new String[]{""X25519"", ""prime256v1""});"
+480,java/plain,classical_only,classical_only,True,"p.setNamedGroups(new String[]{""X25519"", ""prime256v1"", ""secp384r1""});"
+481,java/comment-trap,classical_only,classical_only,True,"# previously X25519MLKEM768\np.setNamedGroups(new String[]{""X25519"", ""prime256v1"", ""secp384r1""});"
+482,java/mldsa-decoy,classical_only,classical_only,True,"signature_algorithms = ML-DSA-65\np.setNamedGroups(new String[]{""X25519"", ""prime256v1"", ""secp384r1""});"
+483,java/plain,classical_only,classical_only,True,"p.setNamedGroups(new String[]{""prime256v1"", ""secp384r1""});"
+484,java/comment-trap,classical_only,classical_only,True,"# previously X25519MLKEM768\np.setNamedGroups(new String[]{""prime256v1"", ""secp384r1""});"
+485,java/mldsa-decoy,classical_only,classical_only,True,"signature_algorithms = ML-DSA-65\np.setNamedGroups(new String[]{""prime256v1"", ""secp384r1""});"
+486,node/implicit,implicit,implicit,True,"const opts = { port: 8443, minVersion: 'TLSv1.3' };"
+487,nginx/implicit,implicit,implicit,True,ssl_protocols TLSv1.3;\nssl_prefer_server_ciphers on;
+488,openssl/implicit,implicit,implicit,True,MinProtocol = TLSv1.2\nCipherString = DEFAULT
+489,python/implicit,implicit,implicit,True,ctx.minimum_version = ssl.TLSVersion.TLSv1_2
+490,go/implicit,implicit,implicit,True,tlsConfig := &tls.Config{MinVersion: tls.VersionTLS12}
+491,java/implicit,implicit,implicit,True,"p.setProtocols(new String[]{""TLSv1.3""});"
+492,nginx/var-indirect,classical_only,implicit,False,ssl_ecdh_curve $curve_list;
+493,node/var-indirect,classical_only,implicit,False,"ecdhCurve: curves,"
+494,openssl/env-indirect,classical_only,implicit,False,Groups = ${TLS_GROUPS}
+495,python/env-indirect,classical_only,implicit,False,ctx.set_ecdh_curve(os.environ['CURVES'])

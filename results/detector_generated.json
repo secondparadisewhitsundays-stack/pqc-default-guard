@@ -1,0 +1,44 @@
+{
+  "n": 496,
+  "exact": 492,
+  "tp": 108,
+  "fp": 0,
+  "fn": 4,
+  "tn": 384,
+  "precision": 1.0,
+  "recall": 0.9642857142857143,
+  "misses": [
+    {
+      "id": 492,
+      "construction": "nginx/var-indirect",
+      "expected": "classical_only",
+      "got": "implicit",
+      "exact_match": false,
+      "snippet": "ssl_ecdh_curve $curve_list;"
+    },
+    {
+      "id": 493,
+      "construction": "node/var-indirect",
+      "expected": "classical_only",
+      "got": "implicit",
+      "exact_match": false,
+      "snippet": "ecdhCurve: curves,"
+    },
+    {
+      "id": 494,
+      "construction": "openssl/env-indirect",
+      "expected": "classical_only",
+      "got": "implicit",
+      "exact_match": false,
+      "snippet": "Groups = ${TLS_GROUPS}"
+    },
+    {
+      "id": 495,
+      "construction": "python/env-indirect",
+      "expected": "classical_only",
+      "got": "implicit",
+      "exact_match": false,
+      "snippet": "ctx.set_ecdh_curve(os.environ['CURVES'])"
+    }
+  ]
+}

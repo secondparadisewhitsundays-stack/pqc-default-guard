@@ -1,0 +1,34 @@
+id,expected,got,exact_match,note
+0,pq_strong,pq_strong,True,node explicit hybrid
+1,classical_only,classical_only,True,node classical list (OX example)
+2,pq_strong,pq_strong,True,1024-level hybrid
+3,pq_weak,pq_weak,True,weak-only PQ
+4,pq_strong,pq_strong,True,hybrid only
+5,implicit,implicit,True,"no group line, default preserved"
+6,classical_only,classical_only,True,PQ only in comment above classical line
+7,classical_only,classical_only,True,PQ only in // comment
+8,classical_only,classical_only,True,PQ in trailing comment
+9,classical_only,classical_only,True,"PQ in log string, not group line"
+10,pq_strong,pq_strong,True,hyphenated ML-KEM-768 spelling
+11,pq_strong,pq_strong,True,lowercase spelling
+12,pq_strong,pq_strong,True,P-256 hybrid
+13,classical_only,classical_only,True,NIST curves only
+14,classical_only,classical_only,True,go classical
+15,implicit,implicit,True,no curves mentioned
+16,classical_only,classical_only,True,annotation does not change status label
+17,pq_strong,pq_strong,True,pure ML-KEM-1024
+18,pq_weak,pq_weak,True,hyphenated weak
+19,pq_strong,pq_strong,True,strong with stray annotation
+20,classical_only,classical_only,True,ML-DSA sig does not rescue classical KEX
+21,classical_only,classical_only,True,PQ inside block comment
+22,pq_strong,pq_strong,True,generic supported_groups
+23,classical_only,classical_only,True,ffdhe + classical
+24,pq_strong,pq_strong,True,hybrid single
+25,pq_strong,pq_strong,True,weak+strong -> strong
+26,implicit,implicit,True,nginx no curve line
+27,pq_strong,pq_strong,True,lowercase 1024
+28,pq_strong,pq_strong,True,multi-line go list
+29,classical_only,classical_only,True,multi-line classical list
+30,classical_only,classical_only,True,HARD: indirect variable (known limitation)
+31,classical_only,classical_only,True,HARD: env-var default expansion
+32,classical_only,implicit,False,HARD: nginx variable indirection
